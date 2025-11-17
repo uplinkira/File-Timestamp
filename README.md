@@ -1,6 +1,6 @@
 # File-Timestamp: Batch File Timestamping Tool
 
-A simple, user-friendly Python script designed for batch renaming files in a specified directory by appending a timestamp to their names.
+A simple Python script designed for batch renaming files in a specified directory by appending a timestamp to their names.
 
 ## 🚀 Quick Start
 
